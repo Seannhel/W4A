@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.5;
+}
+
+header{
+    background:#48a0e8;
+    padding:20px;
+    text-align:center;
+}
+
+.logo{
+    width:200px;
+}
+
+section{
+    padding:20px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+/* ===================
+Meet the Team
+=================== */
+
+.team-grid{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:50px;
+}
+
+.team article{
+    border:1px solid #e5d30f;
+    padding:15px;
+}
+
+.team article h3{
+    margin:10px 0;
+}
+
+/* Hide paragraph on mobile */
+
+.team article p{
+    display:grid;
+}
+
+/* ===================
+Products
+=================== */
+
+.product{
+    display:grid;
+    grid-template-columns:1fr;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.product img{
+    order:1;
+}
+
+.product p{
+    order:2;
+}
+
+/* ===================
+Footer
+=================== */
+
+footer{
+    background:#0476e8;
+    color:rgb(235, 178, 8);
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding:25px;
+}
+
+footer a{
+    color:rgba(227, 220, 220, 0.829);
+    text-decoration:none;
+}
+
+button{
+    padding:10px;
+    margin:5px;
+}
+
+/* ===================
+Tablet
+=================== */
+
+@media (min-width:768px){
+
+    .team-grid{
+        grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    }
+
+    .team article p{
+        display:block;
+    }
+
+}
+
+/* ===================
+Desktop
+=================== */
+
+@media (min-width:1024px){
+
+    .product{
+        grid-template-columns:1fr 1fr;
+        align-items:center;
+    }
+
+    /* First product
+       image left
+       text right */
+
+    .first img{
+        order:1;
+    }
+
+    .first p{
+        order:2;
+    }
+
+    /* Second product
+       image right
+       text left */
+
+    .second img{
+        order:2;
+    }
+
+    .second p{
+        order:1;
+    }
+
+    footer{
+        flex-direction:row;
+        justify-content:space-between;
+    }
+
+}
